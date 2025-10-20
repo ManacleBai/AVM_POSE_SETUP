@@ -1,0 +1,79 @@
+# ===============================
+# Python + YOLOv8 Project .gitignore
+# ===============================
+
+# --- Python build / cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# --- Virtual environments ---
+env/
+venv/
+.yolo_env/
+yolo_env/
+yolo_env_8_segment/
+.yolo_env_8_segment/
+*.venv/
+
+# --- Jupyter notebook checkpoints ---
+.ipynb_checkpoints
+
+# --- Logs / temp files ---
+*.log
+*.tmp
+*.bak
+*.swp
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Compiled / binary ---
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# --- Large data & model files ---
+runs/
+outputs/
+results/
+checkpoints/
+weights/
+models/
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# --- Data & cache directories ---
+data/
+datasets/
+cache/
+temp/
+*.zip
+*.tar
+*.gz
+
+# --- Other project-specific ---
+# Exclude generated images or video results
+inference_output/
+predictions/
+export/
